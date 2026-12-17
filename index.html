@@ -2,979 +2,728 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Tradie Admin & Marketing Support NZ | Your Tradie Support</title>
+<title>Tradie Admin & Marketing Support NZ | Your Tradie Support</title>
+<meta name="description" content="Practical admin and basic marketing support for NZ tradies and small businesses. Quotes, invoicing, Xero admin, job coordination, websites and social media support.">
+<meta name="keywords" content="tradie admin support NZ, small business administration, quotes, invoicing, Xero, website support, Facebook marketing, Google SEO">
+<meta name="author" content="Your Tradie Support">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://yourtradiesupport.co.nz/">
+<meta name="theme-color" content="#173653">
 
-  <meta name="description" content="Your Tradie Support provides practical admin and basic marketing support for NZ tradies and small businesses. Get help with quotes, invoicing, Xero admin, job coordination, websites and Google or Facebook support. Flexible, pay-as-you-go with no contracts.">
+<meta property="og:title" content="Your Tradie Support">
+<meta property="og:description" content="Admin and basic marketing support for tradies and small businesses.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yourtradiesupport.co.nz/">
+<meta property="og:image" content="https://yourtradiesupport.co.nz/logo.png">
 
-  <meta name="keywords" content="tradie admin support NZ, admin support for tradies, small business administration, quotes and invoicing, Xero admin support, job coordination, website support, Facebook marketing, Google Business Profile, New Zealand">
+<script src="https://cdn.tailwindcss.com"></script>
 
-  <meta name="author" content="Your Tradie Support">
-  <meta name="robots" content="index, follow, max-image-preview:large">
-  <link rel="canonical" href="https://yourtradiesupport.co.nz/">
-  <meta name="theme-color" content="#173653">
+<style>
+html { scroll-behavior:smooth; }
 
-  <meta property="og:title" content="Tradie Admin & Marketing Support NZ | Your Tradie Support">
-  <meta property="og:description" content="Practical admin and basic marketing support for NZ tradies and small businesses.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://yourtradiesupport.co.nz/">
-  <meta property="og:image" content="https://yourtradiesupport.co.nz/logo.png">
-  <meta property="og:locale" content="en_NZ">
+body {
+  font-family:Arial,Helvetica,sans-serif;
+  color:#173653;
+  margin:0;
+}
 
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Your Tradie Support">
-  <meta name="twitter:description" content="Practical admin and basic marketing support for NZ tradies and small businesses.">
-  <meta name="twitter:image" content="https://yourtradiesupport.co.nz/logo.png">
+.brand-blue { color:#173653; }
+.brand-orange { color:#ef7925; }
 
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "Your Tradie Support",
-    "url": "https://yourtradiesupport.co.nz/",
-    "logo": "https://yourtradiesupport.co.nz/logo.png",
-    "description": "Practical admin and basic marketing support for tradies and small businesses across New Zealand.",
-    "email": "yourtradiesupp@gmail.com",
-    "telephone": "+642108690193",
-    "areaServed": {
-      "@type": "Country",
-      "name": "New Zealand"
-    },
-    "sameAs": [
-      "https://www.facebook.com/share/14yJG97Ad4B/"
-    ]
+.section { scroll-margin-top:150px; }
+
+/* HEADER */
+
+.site-header {
+  width:100%;
+  background:#fff;
+  box-shadow:0 2px 6px rgba(0,0,0,.08);
+  position:sticky;
+  top:0;
+  z-index:50;
+}
+
+.header-inner {
+  width:100%;
+  max-width:1800px;
+  margin:0 auto;
+  padding:8px 35px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:35px;
+  flex-wrap:nowrap;
+}
+
+.brand-block {
+  display:flex;
+  align-items:center;
+  gap:16px;
+  flex:0 1 630px;
+  min-width:0;
+  text-decoration:none;
+}
+
+.brand-block img {
+  width:82px;
+  height:82px;
+  object-fit:contain;
+  flex-shrink:0;
+}
+
+.brand-text {
+  min-width:0;
+  width:100%;
+}
+
+.brand-text h1 {
+  font-size:30px;
+  line-height:1.15;
+  font-weight:700;
+  color:#173653;
+  margin:0 0 5px;
+  white-space:nowrap;
+}
+
+.brand-text p {
+  font-size:16px;
+  line-height:1.35;
+  color:#555;
+  margin:0;
+  max-width:420px;
+}
+
+.main-nav {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-wrap:nowrap;
+  gap:20px;
+  white-space:nowrap;
+  flex:0 0 auto;
+}
+
+.main-nav a {
+  font-size:15px;
+  font-weight:600;
+  color:#374151;
+  text-decoration:none;
+  transition:color .2s;
+}
+
+.main-nav a:hover { color:#ef7925; }
+
+.main-nav a.contact-button {
+  background:#ef7925;
+  color:white;
+  padding:15px 23px;
+  border-radius:10px;
+}
+
+.main-nav a.contact-button:hover {
+  background:#d96516;
+  color:white;
+}
+
+/* CONTENT */
+
+.service-card {
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+
+.service-card:hover {
+  transform:translateY(-3px);
+  box-shadow:0 8px 22px rgba(23,54,83,.09);
+}
+
+.contact-card {
+  display:flex;
+  align-items:center;
+  gap:16px;
+  padding:18px;
+  border-radius:13px;
+  text-decoration:none;
+  transition:transform .2s;
+}
+
+.contact-card:hover { transform:translateY(-2px); }
+
+.partner-logo {
+  display:block;
+  width:100%;
+  height:115px;
+  object-fit:contain;
+}
+
+/* TABLET */
+
+@media(max-width:1450px) {
+  .header-inner {
+    gap:22px;
+    padding-left:20px;
+    padding-right:20px;
   }
-  </script>
 
-  <script src="https://cdn.tailwindcss.com"></script>
+  .brand-block { flex-basis:510px; }
 
-  <style>
-    html {
-      scroll-behavior: smooth;
-    }
+  .brand-block img {
+    width:74px;
+    height:74px;
+  }
 
-    body {
-      font-family: Arial, Helvetica, sans-serif;
-      color: #173653;
-      margin: 0;
-    }
+  .brand-text h1 { font-size:25px; }
+  .brand-text p { font-size:13px; }
 
-    .brand-blue {
-      color: #173653;
-    }
+  .main-nav { gap:14px; }
+  .main-nav a { font-size:13px; }
 
-    .brand-orange {
-      color: #ef7925;
-    }
+  .main-nav a.contact-button {
+    padding:13px 17px;
+  }
+}
 
-    .section {
-      scroll-margin-top: 150px;
-    }
+@media(max-width:1100px) {
+  .header-inner {
+    flex-direction:column;
+    align-items:flex-start;
+    gap:14px;
+    padding:12px 20px;
+  }
 
-    /* HEADER */
+  .brand-block {
+    flex:0 1 auto;
+    width:100%;
+  }
 
-    .site-header {
-      width: 100%;
-      background: #ffffff;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
-      position: sticky;
-      top: 0;
-      z-index: 50;
-    }
+  .brand-block img {
+    width:65px;
+    height:65px;
+  }
 
-    .header-inner {
-      width: 100%;
-      max-width: 1900px;
-      margin: 0 auto;
-      padding: 12px 30px;
-      display: flex;
-      align-items: center;
-      justify-content: flex-start;
-      gap: 45px;
-      flex-wrap: nowrap;
-    }
+  .brand-text h1 { font-size:24px; }
 
-    .brand-block {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      flex: 0 0 auto;
-      text-decoration: none;
-      min-width: 0;
-    }
+  .main-nav {
+    width:100%;
+    justify-content:flex-start;
+    flex-wrap:wrap;
+    gap:14px 20px;
+  }
+}
 
-    .brand-block img {
-      width: 64px;
-      height: 64px;
-      object-fit: contain;
-      flex-shrink: 0;
-    }
+@media(max-width:640px) {
+  .header-inner { padding:12px 16px; }
 
-    .brand-text {
-      white-space: normal;
-      width: 390px;
-    }
+  .brand-block img {
+    width:55px;
+    height:55px;
+  }
 
-    .brand-text h1 {
-      font-size: 27px;
-      line-height: 1.2;
-      font-weight: 700;
-      color: #173653;
-      margin: 0 0 4px 0;
-      white-space: nowrap;
-    }
+  .brand-block { gap:10px; }
 
-    .brand-text p {
-      font-size: 15px;
-      line-height: 1.35;
-      color: #555555;
-      margin: 0;
-      max-width: 390px;
-    }
+  .brand-text h1 { font-size:21px; }
+  .brand-text p { font-size:11px; }
 
-    .main-nav {
-      display: flex;
-      align-items: center;
-      justify-content: flex-start;
-      flex-wrap: nowrap;
-      gap: 22px;
-      white-space: nowrap;
-      flex: 0 0 auto;
-    }
+  .main-nav { gap:12px 16px; }
+  .main-nav a { font-size:13px; }
+}
+</style>
 
-    .main-nav a {
-      font-size: 15px;
-      font-weight: 600;
-      color: #374151;
-      text-decoration: none;
-      transition: color 0.2s ease;
-    }
+<!-- GOOGLE ADS TRACKING -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18571950788"></script>
+<script>
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());
+gtag('config','AW-18571950788');
 
-    .main-nav a:hover {
-      color: #ef7925;
-    }
+function gtag_report_conversion(url) {
+  var callback=function(){
+    if(typeof(url)!='undefined') window.location=url;
+  };
+  gtag('event','conversion',{
+    'send_to':'AW-18571950788/JYVPCIfAiLgdEMT15ZdF',
+    'event_callback':callback
+  });
+  return false;
+}
+</script>
 
-    .main-nav a.contact-button {
-      background: #ef7925;
-      color: white;
-      padding: 15px 22px;
-      border-radius: 10px;
-      white-space: nowrap;
-    }
-
-    .main-nav a.contact-button:hover {
-      background: #d96516;
-      color: white;
-    }
-
-    /* OTHER STYLES */
-
-    .about-photo-space {
-      min-height: 360px;
-    }
-
-    .service-card {
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
-    }
-
-    .service-card:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 8px 22px rgba(23, 54, 83, 0.09);
-    }
-
-    .contact-card {
-      display: flex;
-      align-items: center;
-      gap: 16px;
-      padding: 18px;
-      border-radius: 13px;
-      text-decoration: none;
-      transition: transform 0.2s ease, background 0.2s ease;
-    }
-
-    .contact-card:hover {
-      transform: translateY(-2px);
-    }
-
-    .partner-logo {
-      display: block;
-      width: 100%;
-      height: 115px;
-      object-fit: contain;
-    }
-
-    /* SMALLER SCREENS */
-
-    @media (max-width: 1500px) {
-      .header-inner {
-        gap: 24px;
-        padding-left: 20px;
-        padding-right: 20px;
-      }
-
-      .brand-block img {
-        width: 58px;
-        height: 58px;
-      }
-
-      .brand-text {
-        width: 340px;
-      }
-
-      .brand-text h1 {
-        font-size: 24px;
-      }
-
-      .brand-text p {
-        font-size: 13px;
-        max-width: 340px;
-      }
-
-      .main-nav {
-        gap: 16px;
-      }
-
-      .main-nav a {
-        font-size: 13px;
-      }
-
-      .main-nav a.contact-button {
-        padding: 13px 17px;
-      }
-    }
-
-    @media (max-width: 1100px) {
-      .header-inner {
-        flex-direction: column;
-        align-items: flex-start;
-        padding: 14px 20px;
-        gap: 15px;
-      }
-
-      .brand-block {
-        width: 100%;
-      }
-
-      .brand-text {
-        width: auto;
-      }
-
-      .brand-text p {
-        max-width: 390px;
-      }
-
-      .main-nav {
-        width: 100%;
-        flex-wrap: wrap;
-        gap: 15px 20px;
-      }
-    }
-
-    @media (max-width: 640px) {
-      .header-inner {
-        padding: 12px 16px;
-      }
-
-      .brand-block img {
-        width: 52px;
-        height: 52px;
-      }
-
-      .brand-text h1 {
-        font-size: 21px;
-      }
-
-      .brand-text p {
-        font-size: 11px;
-      }
-
-      .main-nav {
-        gap: 12px 16px;
-      }
-
-      .main-nav a {
-        font-size: 13px;
-      }
-
-      .about-photo-space {
-        min-height: 250px;
-      }
-    }
-  </style>
-
-  <!-- GOOGLE ADS TRACKING -->
-
-  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18571950788"></script>
-
-  <script>
-    window.dataLayer = window.dataLayer || [];
-
-    function gtag(){
-      dataLayer.push(arguments);
-    }
-
-    gtag('js', new Date());
-    gtag('config', 'AW-18571950788');
-
-    function gtag_report_conversion(url) {
-      var callback = function () {
-        if (typeof(url) != 'undefined') {
-          window.location = url;
-        }
-      };
-
-      gtag('event', 'conversion', {
-        'send_to': 'AW-18571950788/JYVPCIfAiLgdEMT15ZdF',
-        'event_callback': callback
-      });
-
-      return false;
-    }
-  </script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"Your Tradie Support",
+  "url":"https://yourtradiesupport.co.nz/",
+  "logo":"https://yourtradiesupport.co.nz/logo.png",
+  "description":"Practical admin and basic marketing support for tradies and small businesses across New Zealand.",
+  "email":"yourtradiesupp@gmail.com",
+  "telephone":"+642108690193",
+  "areaServed":{"@type":"Country","name":"New Zealand"},
+  "sameAs":["https://www.facebook.com/share/14yJG97Ad4B/"]
+}
+</script>
 
 </head>
 
 <body class="bg-white">
 
-  <!-- HEADER -->
+<!-- HEADER -->
 
-  <header id="top" class="site-header">
+<header id="top" class="site-header">
+  <div class="header-inner">
 
-    <div class="header-inner">
+    <a href="#top" class="brand-block">
+      <img src="logo.png" alt="Your Tradie Support logo">
 
-      <a href="#top" class="brand-block">
-
-        <img src="logo.png" alt="Your Tradie Support logo">
-
-        <div class="brand-text">
-
-          <h1>Your Tradie Support</h1>
-
-          <p>Admin & Basic Marketing Support for Tradies and<br>Small Businesses</p>
-
-        </div>
-
-      </a>
-
-      <nav class="main-nav">
-
-        <a href="#about">About Us</a>
-
-        <a href="#admin">Admin Support</a>
-
-        <a href="#marketing">Basic Marketing</a>
-
-        <a href="#homeowners">Homeowners: Find a Tradie</a>
-
-        <a href="#partners">Our Partners</a>
-
-        <a href="#contact" class="contact-button">Contact Us</a>
-
-      </nav>
-
-    </div>
-
-  </header>
-
-
-  <!-- ABOUT US -->
-
-  <section id="about" class="section py-16 md:py-20 bg-white">
-
-    <div class="max-w-7xl mx-auto px-5">
-
-      <div class="grid md:grid-cols-2 gap-12 items-center">
-
-        <div class="about-photo-space w-full">
-
-          <img
-            src="ollie-natalie.jpg"
-            alt="Ollie and Natalie from Your Tradie Support"
-            class="w-full h-[380px] md:h-[500px] object-cover object-center rounded-2xl shadow-lg"
-          >
-
-        </div>
-
-        <div>
-
-          <p class="text-[#ef7925] font-bold uppercase tracking-wide text-sm mb-3">
-            About Us
-          </p>
-
-          <h2 class="text-3xl md:text-4xl font-bold brand-blue mb-6">
-            A little about us.
-          </h2>
-
-          <p class="text-gray-700 leading-7 mb-4">
-            Hi, we're Ollie and Natalie, and we run Your Tradie Support.
-          </p>
-
-          <p class="text-gray-700 leading-7 mb-4">
-            We understand how busy running a trade or small business can be. With a young family of our own, we know how important family time is. When you run a small business, there's always something to do, whether it's quotes, invoices, customer queries, websites or keeping your social media up to date.
-          </p>
-
-          <p class="text-gray-700 leading-7 mb-4">
-            Between us, we have over 10 years of experience in the transport industry, as well as over 10 years of experience in administration and finance roles across various sectors. Over that time, we've gained a lot of knowledge and practical experience that we can put to good use through Your Tradie Support.
-          </p>
-
-          <p class="text-gray-700 leading-7 mb-4">
-            We started Your Tradie Support to give tradies and small businesses an extra pair of hands with their day-to-day admin and basic marketing.
-          </p>
-
-          <p class="text-gray-700 leading-7">
-            Our aim is simple: to take some of the workload off your shoulders so you can focus on running your business and spending more time with the things that matter most to you.
-          </p>
-
-        </div>
-
+      <div class="brand-text">
+        <h1>Your Tradie Support</h1>
+        <p>Admin & Basic Marketing Support for Tradies and<br>Small Businesses</p>
       </div>
+    </a>
+
+    <nav class="main-nav">
+      <a href="#about">About Us</a>
+      <a href="#admin">Admin Support</a>
+      <a href="#marketing">Basic Marketing</a>
+      <a href="#homeowners">Homeowners: Find a Tradie</a>
+      <a href="#partners">Our Partners</a>
+      <a href="#contact" class="contact-button">Contact Us</a>
+    </nav>
+
+  </div>
+</header>
+
+
+<!-- ABOUT US -->
+
+<section id="about" class="section py-16 md:py-20 bg-white">
+<div class="max-w-7xl mx-auto px-5">
+
+<div class="grid md:grid-cols-2 gap-12 items-center">
+
+<div>
+<img src="ollie-natalie.jpg"
+alt="Ollie and Natalie from Your Tradie Support"
+class="w-full h-[380px] md:h-[500px] object-cover object-center rounded-2xl shadow-lg">
+</div>
+
+<div>
+<p class="text-[#ef7925] font-bold uppercase tracking-wide text-sm mb-3">About Us</p>
+
+<h2 class="text-3xl md:text-4xl font-bold brand-blue mb-6">A little about us.</h2>
+
+<p class="text-gray-700 leading-7 mb-4">
+Hi, we're Ollie and Natalie, and we run Your Tradie Support.
+</p>
+
+<p class="text-gray-700 leading-7 mb-4">
+We understand how busy running a trade or small business can be. With a young family of our own, we know how important family time is. When you run a small business, there's always something to do, whether it's quotes, invoices, customer queries, websites or keeping your social media up to date.
+</p>
+
+<p class="text-gray-700 leading-7 mb-4">
+Between us, we have over 10 years of experience in the transport industry, as well as over 10 years of experience in administration and finance roles across various sectors. Over that time, we've gained a lot of knowledge and practical experience that we can put to good use through Your Tradie Support.
+</p>
+
+<p class="text-gray-700 leading-7 mb-4">
+We started Your Tradie Support to give tradies and small businesses an extra pair of hands with their day-to-day admin and basic marketing.
+</p>
+
+<p class="text-gray-700 leading-7">
+Our aim is simple: to take some of the workload off your shoulders so you can focus on running your business and spending more time with the things that matter most to you.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<!-- ADMIN SUPPORT -->
+
+<section id="admin" class="section py-16 md:py-20 bg-[#f7f8fa]">
+<div class="max-w-7xl mx-auto px-5">
+
+<div class="text-center max-w-3xl mx-auto mb-12">
+<p class="text-[#ef7925] font-bold uppercase tracking-wide text-sm mb-3">What We Do</p>
+<h2 class="text-3xl md:text-4xl font-bold brand-blue mb-5">Admin Support</h2>
+<p class="text-gray-700 leading-7">
+Whether you're a sole trader, small business or running a growing team, we can help take care of your admin. Check out our services below.
+</p>
+</div>
+
+<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+<div class="service-card bg-white rounded-xl p-7 shadow-sm">
+<div class="text-3xl mb-4">📄</div>
+<h3 class="text-xl font-bold brand-blue mb-3">Quotes & Invoicing</h3>
+<p class="text-gray-600 leading-7">Preparing quotes, sending invoices and following up on outstanding paperwork.</p>
+</div>
+
+<div class="service-card bg-white rounded-xl p-7 shadow-sm">
+<div class="text-3xl mb-4">📞</div>
+<h3 class="text-xl font-bold brand-blue mb-3">Customers & Suppliers</h3>
+<p class="text-gray-600 leading-7">Emails, customer updates, supplier orders and communication.</p>
+</div>
+
+<div class="service-card bg-white rounded-xl p-7 shadow-sm">
+<div class="text-3xl mb-4">📅</div>
+<h3 class="text-xl font-bold brand-blue mb-3">Job Coordination</h3>
+<p class="text-gray-600 leading-7">Job setup, scheduling, paperwork and keeping jobs organised.</p>
+</div>
+
+<div class="service-card bg-white rounded-xl p-7 shadow-sm">
+<div class="text-3xl mb-4">💻</div>
+<h3 class="text-xl font-bold brand-blue mb-3">Xero & Accounts Admin</h3>
+<p class="text-gray-600 leading-7">Invoices, accounts receivable and day-to-day Xero administration.</p>
+</div>
+
+<div class="service-card bg-white rounded-xl p-7 shadow-sm">
+<div class="text-3xl mb-4">📁</div>
+<h3 class="text-xl font-bold brand-blue mb-3">Documents & Paperwork</h3>
+<p class="text-gray-600 leading-7">Job files, customer documents, forms and business records.</p>
+</div>
+
+<div class="service-card bg-white rounded-xl p-7 shadow-sm">
+<div class="text-3xl mb-4">🤝</div>
+<h3 class="text-xl font-bold brand-blue mb-3">General Business Admin</h3>
+<p class="text-gray-600 leading-7">An extra pair of hands for the jobs that keep getting pushed aside.</p>
+</div>
+
+</div>
+
+<div class="mt-12 bg-[#173653] text-white rounded-2xl p-8 md:p-10 text-center">
+<h3 class="text-2xl font-bold mb-4">Support that works around your business.</h3>
+<p class="leading-7 max-w-3xl mx-auto mb-7">
+You don't need to employ someone full-time to get on top of your admin. Bring in support when you need it, for the tasks you need help with.
+</p>
+<a href="mailto:yourtradiesupp@gmail.com?subject=Admin%20Support%20Enquiry"
+onclick="return gtag_report_conversion(this.href)"
+class="inline-block bg-[#ef7925] text-white font-bold px-7 py-4 rounded-lg hover:bg-[#d96516]">
+Ask About Admin Support →
+</a>
+</div>
+
+</div>
+</section>
+
+
+<!-- BASIC MARKETING -->
+
+<section id="marketing" class="section py-16 md:py-20 bg-[#eaf1f8]">
+<div class="max-w-7xl mx-auto px-5">
+
+<div class="text-center max-w-3xl mx-auto mb-12">
+<p class="text-[#ef7925] font-bold uppercase tracking-wide text-sm mb-3">Get Noticed</p>
+<h2 class="text-3xl md:text-4xl font-bold brand-blue mb-5">Get your business noticed online.</h2>
+<p class="text-gray-700 leading-7">
+Need a website or help getting your business noticed online? Flexible, pay-as-you-go support with no contracts. Only pay for the work you need.
+</p>
+</div>
+
+<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+<div class="service-card bg-white rounded-xl p-7 shadow-sm">
+<div class="text-3xl mb-4">🌐</div>
+<h3 class="text-xl font-bold brand-blue mb-3">Website Creation</h3>
+<p class="text-gray-600 leading-7">Simple business websites, new website setup, design and getting your business online.</p>
+</div>
+
+<div class="service-card bg-white rounded-xl p-7 shadow-sm">
+<div class="text-3xl mb-4">🖥️</div>
+<h3 class="text-xl font-bold brand-blue mb-3">Website Updates</h3>
+<p class="text-gray-600 leading-7">Updating website information, photos, services, contact details and content.</p>
+</div>
+
+<div class="service-card bg-white rounded-xl p-7 shadow-sm">
+<div class="text-3xl mb-4">📱</div>
+<h3 class="text-xl font-bold brand-blue mb-3">Social Media</h3>
+<p class="text-gray-600 leading-7">Facebook and Instagram page setup, regular posts, photos and content.</p>
+</div>
+
+<div class="service-card bg-white rounded-xl p-7 shadow-sm">
+<div class="text-3xl mb-4">🔎</div>
+<h3 class="text-xl font-bold brand-blue mb-3">Google SEO</h3>
+<p class="text-gray-600 leading-7">Basic SEO improvements to help your website appear in relevant Google searches.</p>
+</div>
+
+<div class="service-card bg-white rounded-xl p-7 shadow-sm">
+<div class="text-3xl mb-4">📍</div>
+<h3 class="text-xl font-bold brand-blue mb-3">Google Business Profile</h3>
+<p class="text-gray-600 leading-7">Setting up and updating your Google business listing, services and business information.</p>
+</div>
+
+<div class="service-card bg-white rounded-xl p-7 shadow-sm">
+<div class="text-3xl mb-4">📢</div>
+<h3 class="text-xl font-bold brand-blue mb-3">Online Advertising</h3>
+<p class="text-gray-600 leading-7">Help with Facebook, Instagram and Google advertising campaigns and promotions.</p>
+</div>
+
+</div>
+
+<div class="mt-12 bg-[#173653] text-white rounded-2xl p-8 md:p-10 text-center">
+<h3 class="text-2xl font-bold mb-4">Your business deserves to be seen.</h3>
+<p class="leading-7 max-w-3xl mx-auto mb-7">
+Whether you need a new website, help with Facebook or just someone to keep your online presence updated, we can work through it together.
+</p>
+<a href="mailto:yourtradiesupp@gmail.com?subject=Marketing%20Support%20Enquiry"
+onclick="return gtag_report_conversion(this.href)"
+class="inline-block bg-[#ef7925] text-white font-bold px-7 py-4 rounded-lg hover:bg-[#d96516]">
+Ask About Marketing Support →
+</a>
+</div>
+
+</div>
+</section>
+
+
+<!-- HOMEOWNERS -->
+
+<section id="homeowners" class="section py-16 md:py-20 bg-white">
+<div class="max-w-7xl mx-auto px-5">
+
+<div class="grid md:grid-cols-2 gap-12 items-center">
+
+<div>
+<p class="text-[#ef7925] font-bold uppercase tracking-wide text-sm mb-3">For Homeowners</p>
+
+<h2 class="text-3xl md:text-4xl font-bold brand-blue mb-6">
+Looking for a tradie? Let's get your job moving.
+</h2>
+
+<p class="text-gray-700 leading-7 mb-5">
+Looking for someone to help with a repair, renovation or larger project? Tell us what you need done and where you're based. We'll review your enquiry and, where possible, help connect you with a suitable tradie or business.
+</p>
+
+<p class="text-gray-700 leading-7 mb-8">
+We can assist with residential, commercial and specialist enquiries.
+</p>
+
+<a href="https://docs.google.com/forms/d/e/1FAIpQLSehazhbs_7XpZMGlk9RwILmE7rbBevwZuWzKUUI3cvAx1msfQ/viewform?usp=dialog"
+target="_blank" rel="noopener noreferrer"
+class="inline-block bg-[#ef7925] text-white font-bold px-8 py-4 rounded-lg hover:bg-[#d96516]">
+Log Your Job →
+</a>
+</div>
+
+<div class="bg-[#eaf1f8] rounded-2xl p-8 md:p-10">
+<h3 class="text-2xl font-bold brand-blue mb-7">What sort of work do you need?</h3>
 
-    </div>
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-white rounded-lg p-4 font-semibold">🏠 Roofing</div>
+<div class="bg-white rounded-lg p-4 font-semibold">🔨 Building</div>
+<div class="bg-white rounded-lg p-4 font-semibold">🎨 Painting</div>
+<div class="bg-white rounded-lg p-4 font-semibold">🧱 Concrete</div>
+<div class="bg-white rounded-lg p-4 font-semibold">🌳 Landscaping</div>
+<div class="bg-white rounded-lg p-4 font-semibold">🚧 Fencing</div>
+<div class="bg-white rounded-lg p-4 font-semibold">🛠️ Maintenance</div>
+<div class="bg-white rounded-lg p-4 font-semibold">📋 Inspections</div>
+</div>
 
-  </section>
+<p class="text-gray-600 leading-7 mt-7">
+Don't see your type of work? Submit your enquiry anyway. We also consider specialist and commercial jobs.
+</p>
+</div>
 
+</div>
+</div>
+</section>
 
-  <!-- ADMIN SUPPORT -->
+
+<!-- OUR PARTNERS -->
+
+<section id="partners" class="section py-16 md:py-20 bg-[#f7f8fa]">
+<div class="max-w-7xl mx-auto px-5">
 
-  <section id="admin" class="section py-16 md:py-20 bg-[#f7f8fa]">
-
-    <div class="max-w-7xl mx-auto px-5">
-
-      <div class="text-center max-w-3xl mx-auto mb-12">
-
-        <p class="text-[#ef7925] font-bold uppercase tracking-wide text-sm mb-3">
-          What We Do
-        </p>
-
-        <h2 class="text-3xl md:text-4xl font-bold brand-blue mb-5">
-          Admin Support
-        </h2>
-
-        <p class="text-gray-700 leading-7">
-          Whether you're a sole trader, small business or running a growing team, we can help take care of your admin. Check out our services below.
-        </p>
-
-      </div>
-
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-
-        <div class="service-card bg-white rounded-xl p-7 shadow-sm">
-          <div class="text-3xl mb-4">📄</div>
-          <h3 class="text-xl font-bold brand-blue mb-3">Quotes & Invoicing</h3>
-          <p class="text-gray-600 leading-7">Preparing quotes, sending invoices and following up on outstanding paperwork.</p>
-        </div>
-
-        <div class="service-card bg-white rounded-xl p-7 shadow-sm">
-          <div class="text-3xl mb-4">📞</div>
-          <h3 class="text-xl font-bold brand-blue mb-3">Customers & Suppliers</h3>
-          <p class="text-gray-600 leading-7">Emails, customer updates, supplier orders and communication.</p>
-        </div>
-
-        <div class="service-card bg-white rounded-xl p-7 shadow-sm">
-          <div class="text-3xl mb-4">📅</div>
-          <h3 class="text-xl font-bold brand-blue mb-3">Job Coordination</h3>
-          <p class="text-gray-600 leading-7">Job setup, scheduling, paperwork and keeping jobs organised.</p>
-        </div>
-
-        <div class="service-card bg-white rounded-xl p-7 shadow-sm">
-          <div class="text-3xl mb-4">💻</div>
-          <h3 class="text-xl font-bold brand-blue mb-3">Xero & Accounts Admin</h3>
-          <p class="text-gray-600 leading-7">Invoices, accounts receivable and day-to-day Xero administration.</p>
-        </div>
-
-        <div class="service-card bg-white rounded-xl p-7 shadow-sm">
-          <div class="text-3xl mb-4">📁</div>
-          <h3 class="text-xl font-bold brand-blue mb-3">Documents & Paperwork</h3>
-          <p class="text-gray-600 leading-7">Job files, customer documents, forms and business records.</p>
-        </div>
-
-        <div class="service-card bg-white rounded-xl p-7 shadow-sm">
-          <div class="text-3xl mb-4">🤝</div>
-          <h3 class="text-xl font-bold brand-blue mb-3">General Business Admin</h3>
-          <p class="text-gray-600 leading-7">An extra pair of hands for the jobs that keep getting pushed aside.</p>
-        </div>
-
-      </div>
-
-      <div class="mt-12 bg-[#173653] text-white rounded-2xl p-8 md:p-10 text-center">
-
-        <h3 class="text-2xl font-bold mb-4">
-          Support that works around your business.
-        </h3>
-
-        <p class="leading-7 max-w-3xl mx-auto mb-7">
-          You don't need to employ someone full-time to get on top of your admin. Bring in support when you need it, for the tasks you need help with.
-        </p>
-
-        <a href="mailto:yourtradiesupp@gmail.com?subject=Admin%20Support%20Enquiry"
-           onclick="return gtag_report_conversion(this.href)"
-           class="inline-block bg-[#ef7925] text-white font-bold px-7 py-4 rounded-lg hover:bg-[#d96516]">
-          Ask About Admin Support →
-        </a>
-
-      </div>
-
-    </div>
-
-  </section>
-
-
-  <!-- BASIC MARKETING -->
-
-  <section id="marketing" class="section py-16 md:py-20 bg-[#eaf1f8]">
-
-    <div class="max-w-7xl mx-auto px-5">
-
-      <div class="text-center max-w-3xl mx-auto mb-12">
-
-        <p class="text-[#ef7925] font-bold uppercase tracking-wide text-sm mb-3">
-          Get Noticed
-        </p>
-
-        <h2 class="text-3xl md:text-4xl font-bold brand-blue mb-5">
-          Get your business noticed online.
-        </h2>
-
-        <p class="text-gray-700 leading-7">
-          Need a website or help getting your business noticed online? Flexible, pay-as-you-go support with no contracts. Only pay for the work you need.
-        </p>
-
-      </div>
-
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-
-        <div class="service-card bg-white rounded-xl p-7 shadow-sm">
-          <div class="text-3xl mb-4">🌐</div>
-          <h3 class="text-xl font-bold brand-blue mb-3">Website Creation</h3>
-          <p class="text-gray-600 leading-7">Simple business websites, new website setup, design and getting your business online.</p>
-        </div>
-
-        <div class="service-card bg-white rounded-xl p-7 shadow-sm">
-          <div class="text-3xl mb-4">🖥️</div>
-          <h3 class="text-xl font-bold brand-blue mb-3">Website Updates</h3>
-          <p class="text-gray-600 leading-7">Updating website information, photos, services, contact details and content.</p>
-        </div>
-
-        <div class="service-card bg-white rounded-xl p-7 shadow-sm">
-          <div class="text-3xl mb-4">📱</div>
-          <h3 class="text-xl font-bold brand-blue mb-3">Social Media</h3>
-          <p class="text-gray-600 leading-7">Facebook and Instagram page setup, regular posts, photos and content.</p>
-        </div>
-
-        <div class="service-card bg-white rounded-xl p-7 shadow-sm">
-          <div class="text-3xl mb-4">🔎</div>
-          <h3 class="text-xl font-bold brand-blue mb-3">Google SEO</h3>
-          <p class="text-gray-600 leading-7">Basic SEO improvements to help your website appear in relevant Google searches.</p>
-        </div>
-
-        <div class="service-card bg-white rounded-xl p-7 shadow-sm">
-          <div class="text-3xl mb-4">📍</div>
-          <h3 class="text-xl font-bold brand-blue mb-3">Google Business Profile</h3>
-          <p class="text-gray-600 leading-7">Setting up and updating your Google business listing, services and business information.</p>
-        </div>
-
-        <div class="service-card bg-white rounded-xl p-7 shadow-sm">
-          <div class="text-3xl mb-4">📢</div>
-          <h3 class="text-xl font-bold brand-blue mb-3">Online Advertising</h3>
-          <p class="text-gray-600 leading-7">Help with Facebook, Instagram and Google advertising campaigns and promotions.</p>
-        </div>
-
-      </div>
-
-      <div class="mt-12 bg-[#173653] text-white rounded-2xl p-8 md:p-10 text-center">
-
-        <h3 class="text-2xl font-bold mb-4">
-          Your business deserves to be seen.
-        </h3>
-
-        <p class="leading-7 max-w-3xl mx-auto mb-7">
-          Whether you need a new website, help with Facebook or just someone to keep your online presence updated, we can work through it together.
-        </p>
-
-        <a href="mailto:yourtradiesupp@gmail.com?subject=Marketing%20Support%20Enquiry"
-           onclick="return gtag_report_conversion(this.href)"
-           class="inline-block bg-[#ef7925] text-white font-bold px-7 py-4 rounded-lg hover:bg-[#d96516]">
-          Ask About Marketing Support →
-        </a>
-
-      </div>
-
-    </div>
-
-  </section>
-
-
-  <!-- HOMEOWNERS -->
-
-  <section id="homeowners" class="section py-16 md:py-20 bg-white">
-
-    <div class="max-w-7xl mx-auto px-5">
-
-      <div class="grid md:grid-cols-2 gap-12 items-center">
-
-        <div>
-
-          <p class="text-[#ef7925] font-bold uppercase tracking-wide text-sm mb-3">
-            For Homeowners
-          </p>
-
-          <h2 class="text-3xl md:text-4xl font-bold brand-blue mb-6">
-            Looking for a tradie? Let's get your job moving.
-          </h2>
-
-          <p class="text-gray-700 leading-7 mb-5">
-            Looking for someone to help with a repair, renovation or larger project? Tell us what you need done and where you're based. We'll review your enquiry and, where possible, help connect you with a suitable tradie or business.
-          </p>
-
-          <p class="text-gray-700 leading-7 mb-8">
-            We can assist with residential, commercial and specialist enquiries.
-          </p>
-
-          <a href="https://docs.google.com/forms/d/e/1FAIpQLSehazhbs_7XpZMGlk9RwILmE7rbBevwZuWzKUUI3cvAx1msfQ/viewform?usp=dialog"
-             target="_blank"
-             rel="noopener noreferrer"
-             class="inline-block bg-[#ef7925] text-white font-bold px-8 py-4 rounded-lg hover:bg-[#d96516]">
-            Log Your Job →
-          </a>
-
-        </div>
-
-        <div class="bg-[#eaf1f8] rounded-2xl p-8 md:p-10">
-
-          <h3 class="text-2xl font-bold brand-blue mb-7">
-            What sort of work do you need?
-          </h3>
-
-          <div class="grid grid-cols-2 gap-4">
-            <div class="bg-white rounded-lg p-4 font-semibold">🏠 Roofing</div>
-            <div class="bg-white rounded-lg p-4 font-semibold">🔨 Building</div>
-            <div class="bg-white rounded-lg p-4 font-semibold">🎨 Painting</div>
-            <div class="bg-white rounded-lg p-4 font-semibold">🧱 Concrete</div>
-            <div class="bg-white rounded-lg p-4 font-semibold">🌳 Landscaping</div>
-            <div class="bg-white rounded-lg p-4 font-semibold">🚧 Fencing</div>
-            <div class="bg-white rounded-lg p-4 font-semibold">🛠️ Maintenance</div>
-            <div class="bg-white rounded-lg p-4 font-semibold">📋 Inspections</div>
-          </div>
-
-          <p class="text-gray-600 leading-7 mt-7">
-            Don't see your type of work? Submit your enquiry anyway. We also consider specialist and commercial jobs.
-          </p>
-
-        </div>
-
-      </div>
-
-    </div>
-
-  </section>
-
-
-  <!-- OUR PARTNERS -->
-
-  <section id="partners" class="section py-16 md:py-20 bg-[#f7f8fa]">
-
-    <div class="max-w-7xl mx-auto px-5">
-
-      <div class="text-center max-w-3xl mx-auto mb-12">
-
-        <p class="text-[#ef7925] font-bold uppercase tracking-wide text-sm mb-3">
-          Working Together
-        </p>
-
-        <h2 class="text-3xl md:text-4xl font-bold brand-blue mb-5">
-          Our Partners
-        </h2>
-
-        <p class="text-gray-700 leading-7">
-          We work alongside some great businesses that offer services and support to tradies and small businesses. Get to know our partners below and check out what they have to offer.
-        </p>
-
-      </div>
-
-      <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
-
-        <!-- SAFEMETRICS -->
-
-        <div class="bg-white rounded-2xl p-7 md:p-9 shadow-sm service-card">
-
-          <div class="bg-[#173653] rounded-xl p-6 mb-7 flex items-center justify-center">
-
-            <img
-              src="horizontal.png"
-              alt="Safemetrics logo"
-              class="partner-logo"
-              loading="lazy"
-            >
-
-          </div>
-
-          <h3 class="text-2xl font-bold brand-blue mb-4">
-            Safemetrics
-          </h3>
-
-          <p class="font-semibold text-gray-700 leading-7 mb-4">
-            "Health, safety and hazardous substance assurance for New Zealand organisations facing complex or high-consequence risk."
-          </p>
-
-          <p class="text-gray-600 leading-7 mb-4">
-            Are you up to date with your health and safety paperwork? Whether you're a small business, a group of tradies or a one-man band, Safemetrics has your Health & Safety covered.
-          </p>
-
-          <p class="text-gray-600 leading-7 mb-6">
-            Now an available service for tradies to get that much-needed Health & Safety paperwork. Feel free to contact them directly via their website, or come through Your Tradie Support to check out what special packages we can offer!
-          </p>
-
-          <a
-            href="https://www.safemetrics.co.nz/"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="inline-block bg-[#ef7925] text-white font-bold px-6 py-3 rounded-lg hover:bg-[#d96516]">
-            Visit Safemetrics →
-          </a>
-
-        </div>
-
-
-        <!-- ANCHORPOINT INSURANCE BROKERS -->
-
-        <div class="bg-white rounded-2xl p-7 md:p-9 shadow-sm service-card">
-
-          <div class="bg-white border border-gray-100 rounded-xl p-6 mb-7 flex items-center justify-center">
-
-            <img
-              src="Anchorpoint+Logo+PNG+no+text.webp"
-              alt="Anchorpoint Insurance Brokers logo"
-              class="partner-logo"
-              loading="lazy"
-            >
-
-          </div>
-
-          <h3 class="text-2xl font-bold brand-blue mb-4">
-            Anchorpoint Insurance Brokers
-          </h3>
-
-          <p class="font-semibold text-gray-700 leading-7 mb-4">
-            "You Can't Predict The Unexpected - But You Can Be Ready."
-          </p>
-
-          <p class="text-gray-600 leading-7 mb-4">
-            Natalie at Anchorpoint Insurance Brokers has all your commercial, residential and farming insurance taken care of!
-          </p>
-
-          <p class="text-gray-600 leading-7 mb-6">
-            Having her look at covering our own business, she explained it in lay terms so that we could really understand what we were covering and why! Check out her website and get in touch!
-          </p>
-
-          <a
-            href="https://anchorpoint.nz/"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="inline-block bg-[#ef7925] text-white font-bold px-6 py-3 rounded-lg hover:bg-[#d96516]">
-            Visit Anchorpoint →
-          </a>
-
-        </div>
-
-      </div>
-
-      <div class="text-center mt-12">
-
-        <p class="text-gray-600 leading-7">
-          Interested in becoming a Your Tradie Support partner?
-
-          <a href="#contact" class="font-bold text-[#ef7925] hover:underline">
-            Get in touch with us.
-          </a>
-        </p>
-
-      </div>
-
-    </div>
-
-  </section>
-
-
-  <!-- CONTACT US -->
-
-  <section id="contact" class="section py-16 md:py-20 bg-[#eaf1f8]">
-
-    <div class="max-w-7xl mx-auto px-5">
-
-      <div class="text-center max-w-3xl mx-auto mb-12">
-
-        <p class="text-[#ef7925] font-bold uppercase tracking-wide text-sm mb-3">
-          Get In Touch
-        </p>
-
-        <h2 class="text-3xl md:text-4xl font-bold brand-blue mb-5">
-          Let's take some work off your plate.
-        </h2>
-
-        <p class="text-gray-700 leading-7">
-          Have a question or want to talk about admin or marketing support for your business? Give us a call, send a text or drop us an email.
-        </p>
-
-      </div>
-
-      <div class="max-w-2xl mx-auto bg-white rounded-2xl p-6 md:p-8 shadow-sm">
-
-        <!-- PHONE -->
-
-        <a href="tel:02108690193"
-           onclick="return gtag_report_conversion('tel:02108690193')"
-           class="contact-card bg-[#f7f8fa] mb-4">
-
-          <div class="w-12 h-12 rounded-xl bg-[#ffeadb] flex items-center justify-center flex-shrink-0">
-            <span class="text-2xl">☎</span>
-          </div>
-
-          <div>
-            <p class="text-sm text-gray-500 mb-1">Phone / Text</p>
-            <p class="text-lg font-bold brand-blue">021 086 90193</p>
-            <p class="text-sm text-gray-500 mt-1">Tap to call</p>
-          </div>
-
-        </a>
-
-
-        <!-- EMAIL -->
-
-        <a href="mailto:yourtradiesupp@gmail.com"
-           onclick="return gtag_report_conversion(this.href)"
-           class="contact-card bg-[#eaf1f8] mb-4">
-
-          <div class="w-12 h-12 flex items-center justify-center flex-shrink-0">
-
-            <svg xmlns="http://www.w3.org/2000/svg"
-                 width="26"
-                 height="26"
-                 viewBox="0 0 24 24"
-                 fill="none"
-                 stroke="#173653"
-                 stroke-width="1.8"
-                 stroke-linecap="round"
-                 stroke-linejoin="round">
-
-              <rect x="3" y="5" width="18" height="14" rx="1"></rect>
-              <path d="m3 7 9 6 9-6"></path>
-
-            </svg>
-
-          </div>
-
-          <div>
-            <p class="text-sm text-gray-500 mb-1">Email</p>
-            <p class="font-bold brand-blue">yourtradiesupp@gmail.com</p>
-            <p class="text-sm text-gray-500 mt-1">Tap to send an email</p>
-          </div>
-
-        </a>
-
-
-        <!-- FACEBOOK -->
-
-        <a href="https://www.facebook.com/share/14yJG97Ad4B/"
-           target="_blank"
-           rel="noopener noreferrer"
-           class="contact-card bg-[#eaf1f8] mb-4">
-
-          <div class="w-12 h-12 flex items-center justify-center flex-shrink-0">
-
-            <svg xmlns="http://www.w3.org/2000/svg"
-                 width="38"
-                 height="38"
-                 viewBox="0 0 24 24"
-                 fill="#1877F2"
-                 aria-label="Facebook logo">
-
-              <path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.413c0-3.025 1.792-4.697 4.533-4.697 1.313 0 2.686.236 2.686.236v2.97h-1.513c-1.49 0-1.955.93-1.955 1.885v2.266h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z"/>
-
-            </svg>
-
-          </div>
-
-          <div>
-            <p class="text-sm text-gray-500 mb-1">Facebook</p>
-            <p class="font-bold brand-blue">Find us on Facebook</p>
-            <p class="text-sm text-gray-500 mt-1">Visit our Facebook page</p>
-          </div>
-
-        </a>
-
-
-        <!-- SEND AN ENQUIRY -->
-
-        <a href="mailto:yourtradiesupp@gmail.com?subject=Your%20Tradie%20Support%20Enquiry"
-           onclick="return gtag_report_conversion(this.href)"
-           class="block w-full text-center bg-[#ef7925] text-white font-bold py-4 px-6 rounded-xl hover:bg-[#d96516] transition">
-
-          Send an Enquiry →
-
-        </a>
-
-      </div>
-
-    </div>
-
-  </section>
-
-
-  <!-- FOOTER -->
-
-  <footer class="bg-[#173653] text-white py-8">
-
-    <div class="max-w-7xl mx-auto px-5 text-center">
-
-      <div class="flex items-center justify-center gap-3 mb-4">
-
-        <img src="logo.png"
-             alt="Your Tradie Support logo"
-             class="w-12 h-12 object-contain">
-
-        <div class="text-left">
-
-          <h3 class="font-bold text-lg">
-            Your Tradie Support
-          </h3>
-
-          <p class="text-sm text-blue-100">
-            Admin & Basic Marketing Support for Tradies and Small Businesses
-          </p>
-
-        </div>
-
-      </div>
-
-      <p class="text-sm text-blue-100 mb-3">
-        Practical support for tradies and small businesses across New Zealand.
-      </p>
-
-      <a href="https://www.facebook.com/share/14yJG97Ad4B/"
-         target="_blank"
-         rel="noopener noreferrer"
-         class="inline-block text-[#ff8b38] font-bold hover:text-white">
-
-        Find us on Facebook →
-
-      </a>
-
-      <p class="text-xs text-blue-200 mt-6">
-        © <span id="year"></span> Your Tradie Support. All rights reserved.
-      </p>
-
-    </div>
-
-  </footer>
-
-
-  <!-- AUTOMATIC COPYRIGHT YEAR -->
-
-  <script>
-    document.getElementById("year").textContent = new Date().getFullYear();
-  </script>
+<div class="text-center max-w-3xl mx-auto mb-12">
+<p class="text-[#ef7925] font-bold uppercase tracking-wide text-sm mb-3">Working Together</p>
+<h2 class="text-3xl md:text-4xl font-bold brand-blue mb-5">Our Partners</h2>
+<p class="text-gray-700 leading-7">
+We work alongside some great businesses that offer services and support to tradies and small businesses. Get to know our partners below and check out what they have to offer.
+</p>
+</div>
+
+<div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+
+<!-- SAFEMETRICS -->
+
+<div class="bg-white rounded-2xl p-7 md:p-9 shadow-sm service-card">
+
+<div class="bg-[#173653] rounded-xl p-6 mb-7 flex items-center justify-center">
+<img src="horizontal.png" alt="Safemetrics logo" class="partner-logo" loading="lazy">
+</div>
+
+<h3 class="text-2xl font-bold brand-blue mb-4">Safemetrics</h3>
+
+<p class="font-semibold text-gray-700 leading-7 mb-4">
+"Health, safety and hazardous substance assurance for New Zealand organisations facing complex or high-consequence risk."
+</p>
+
+<p class="text-gray-600 leading-7 mb-4">
+Are you up to date with your health and safety paperwork? Whether you're a small business, a group of tradies or a one-man band, Safemetrics has your Health & Safety covered.
+</p>
+
+<p class="text-gray-600 leading-7 mb-6">
+Now an available service for tradies to get that much-needed Health & Safety paperwork. Feel free to contact them directly via their website, or come through Your Tradie Support to check out what special packages we can offer!
+</p>
+
+<a href="https://www.safemetrics.co.nz/" target="_blank" rel="noopener noreferrer"
+class="inline-block bg-[#ef7925] text-white font-bold px-6 py-3 rounded-lg hover:bg-[#d96516]">
+Visit Safemetrics →
+</a>
+
+</div>
+
+
+<!-- ANCHORPOINT -->
+
+<div class="bg-white rounded-2xl p-7 md:p-9 shadow-sm service-card">
+
+<div class="bg-white border border-gray-100 rounded-xl p-6 mb-7 flex items-center justify-center">
+<img src="Anchorpoint+Logo+PNG+no+text.webp"
+alt="Anchorpoint Insurance Brokers logo"
+class="partner-logo" loading="lazy">
+</div>
+
+<h3 class="text-2xl font-bold brand-blue mb-4">Anchorpoint Insurance Brokers</h3>
+
+<p class="font-semibold text-gray-700 leading-7 mb-4">
+"You Can't Predict The Unexpected - But You Can Be Ready."
+</p>
+
+<p class="text-gray-600 leading-7 mb-4">
+Natalie at Anchorpoint Insurance Brokers has all your commercial, residential and farming insurance taken care of!
+</p>
+
+<p class="text-gray-600 leading-7 mb-6">
+Having her look at covering our own business, she explained it in lay terms so that we could really understand what we were covering and why! Check out her website and get in touch!
+</p>
+
+<a href="https://anchorpoint.nz/" target="_blank" rel="noopener noreferrer"
+class="inline-block bg-[#ef7925] text-white font-bold px-6 py-3 rounded-lg hover:bg-[#d96516]">
+Visit Anchorpoint →
+</a>
+
+</div>
+
+</div>
+
+<div class="text-center mt-12">
+<p class="text-gray-600 leading-7">
+Interested in becoming a Your Tradie Support partner?
+<a href="#contact" class="font-bold text-[#ef7925] hover:underline">Get in touch with us.</a>
+</p>
+</div>
+
+</div>
+</section>
+
+
+<!-- CONTACT US -->
+
+<section id="contact" class="section py-16 md:py-20 bg-[#eaf1f8]">
+<div class="max-w-7xl mx-auto px-5">
+
+<div class="text-center max-w-3xl mx-auto mb-12">
+<p class="text-[#ef7925] font-bold uppercase tracking-wide text-sm mb-3">Get In Touch</p>
+<h2 class="text-3xl md:text-4xl font-bold brand-blue mb-5">Let's take some work off your plate.</h2>
+<p class="text-gray-700 leading-7">
+Have a question or want to talk about admin or marketing support for your business? Give us a call, send a text or drop us an email.
+</p>
+</div>
+
+<div class="max-w-2xl mx-auto bg-white rounded-2xl p-6 md:p-8 shadow-sm">
+
+<a href="tel:02108690193"
+onclick="return gtag_report_conversion('tel:02108690193')"
+class="contact-card bg-[#f7f8fa] mb-4">
+<div class="w-12 h-12 rounded-xl bg-[#ffeadb] flex items-center justify-center flex-shrink-0">
+<span class="text-2xl">☎</span>
+</div>
+<div>
+<p class="text-sm text-gray-500 mb-1">Phone / Text</p>
+<p class="text-lg font-bold brand-blue">021 086 90193</p>
+<p class="text-sm text-gray-500 mt-1">Tap to call</p>
+</div>
+</a>
+
+<a href="mailto:yourtradiesupp@gmail.com"
+onclick="return gtag_report_conversion(this.href)"
+class="contact-card bg-[#eaf1f8] mb-4">
+<div class="w-12 h-12 flex items-center justify-center flex-shrink-0">
+<svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#173653" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<rect x="3" y="5" width="18" height="14" rx="1"></rect>
+<path d="m3 7 9 6 9-6"></path>
+</svg>
+</div>
+<div>
+<p class="text-sm text-gray-500 mb-1">Email</p>
+<p class="font-bold brand-blue">yourtradiesupp@gmail.com</p>
+<p class="text-sm text-gray-500 mt-1">Tap to send an email</p>
+</div>
+</a>
+
+<a href="https://www.facebook.com/share/14yJG97Ad4B/"
+target="_blank" rel="noopener noreferrer"
+class="contact-card bg-[#eaf1f8] mb-4">
+<div class="w-12 h-12 flex items-center justify-center flex-shrink-0">
+<svg xmlns="http://www.w3.org/2000/svg" width="38" height="38" viewBox="0 0 24 24" fill="#1877F2">
+<path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.413c0-3.025 1.792-4.697 4.533-4.697 1.313 0 2.686.236 2.686.236v2.97h-1.513c-1.49 0-1.955.93-1.955 1.885v2.266h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z"/>
+</svg>
+</div>
+<div>
+<p class="text-sm text-gray-500 mb-1">Facebook</p>
+<p class="font-bold brand-blue">Find us on Facebook</p>
+<p class="text-sm text-gray-500 mt-1">Visit our Facebook page</p>
+</div>
+</a>
+
+<a href="mailto:yourtradiesupp@gmail.com?subject=Your%20Tradie%20Support%20Enquiry"
+onclick="return gtag_report_conversion(this.href)"
+class="block w-full text-center bg-[#ef7925] text-white font-bold py-4 px-6 rounded-xl hover:bg-[#d96516] transition">
+Send an Enquiry →
+</a>
+
+</div>
+</div>
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="bg-[#173653] text-white py-8">
+<div class="max-w-7xl mx-auto px-5 text-center">
+
+<div class="flex items-center justify-center gap-3 mb-4">
+<img src="logo.png" alt="Your Tradie Support logo" class="w-12 h-12 object-contain">
+<div class="text-left">
+<h3 class="font-bold text-lg">Your Tradie Support</h3>
+<p class="text-sm text-blue-100">Admin & Basic Marketing Support for Tradies and Small Businesses</p>
+</div>
+</div>
+
+<p class="text-sm text-blue-100 mb-3">
+Practical support for tradies and small businesses across New Zealand.
+</p>
+
+<a href="https://www.facebook.com/share/14yJG97Ad4B/"
+target="_blank" rel="noopener noreferrer"
+class="inline-block text-[#ff8b38] font-bold hover:text-white">
+Find us on Facebook →
+</a>
+
+<p class="text-xs text-blue-200 mt-6">
+© <span id="year"></span> Your Tradie Support. All rights reserved.
+</p>
+
+</div>
+</footer>
+
+<script>
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
 
 </body>
 </html>
