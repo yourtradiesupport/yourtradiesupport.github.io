@@ -69,6 +69,7 @@
     body {
       font-family: Arial, Helvetica, sans-serif;
       color: #173653;
+      margin: 0;
     }
 
     .brand-blue {
@@ -81,6 +82,99 @@
 
     .section {
       scroll-margin-top: 150px;
+    }
+
+    /* HEADER - DESKTOP SINGLE LINE */
+
+    .site-header {
+      width: 100%;
+      background: #ffffff;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+
+    .header-inner {
+      width: 100%;
+      max-width: none;
+      margin: 0 auto;
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 22px;
+      flex-wrap: nowrap;
+    }
+
+    .brand-block {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex: 0 0 auto;
+      text-decoration: none;
+      min-width: 0;
+    }
+
+    .brand-block img {
+      width: 64px;
+      height: 64px;
+      object-fit: contain;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      white-space: nowrap;
+    }
+
+    .brand-text h1 {
+      font-size: 27px;
+      line-height: 1.2;
+      font-weight: 700;
+      color: #173653;
+      margin: 0 0 4px 0;
+    }
+
+    .brand-text p {
+      font-size: 15px;
+      line-height: 1.3;
+      color: #555555;
+      margin: 0;
+    }
+
+    .main-nav {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      flex-wrap: nowrap;
+      gap: 22px;
+      white-space: nowrap;
+      flex: 0 0 auto;
+    }
+
+    .main-nav a {
+      font-size: 15px;
+      font-weight: 600;
+      color: #374151;
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    .main-nav a:hover {
+      color: #ef7925;
+    }
+
+    .main-nav a.contact-button {
+      background: #ef7925;
+      color: white;
+      padding: 15px 22px;
+      border-radius: 10px;
+      white-space: nowrap;
+    }
+
+    .main-nav a.contact-button:hover {
+      background: #d96516;
+      color: white;
     }
 
     .about-photo-space {
@@ -117,7 +211,90 @@
       object-fit: contain;
     }
 
+    /* TABLET AND MOBILE HEADER */
+
+    @media (max-width: 1350px) {
+      .header-inner {
+        gap: 14px;
+        padding-left: 18px;
+        padding-right: 18px;
+      }
+
+      .brand-block img {
+        width: 56px;
+        height: 56px;
+      }
+
+      .brand-text h1 {
+        font-size: 23px;
+      }
+
+      .brand-text p {
+        font-size: 12px;
+      }
+
+      .main-nav {
+        gap: 14px;
+      }
+
+      .main-nav a {
+        font-size: 13px;
+      }
+
+      .main-nav a.contact-button {
+        padding: 13px 16px;
+      }
+    }
+
+    @media (max-width: 1050px) {
+      .header-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 14px 20px;
+      }
+
+      .brand-block {
+        width: 100%;
+      }
+
+      .brand-text {
+        white-space: normal;
+      }
+
+      .main-nav {
+        width: 100%;
+        justify-content: flex-start;
+        flex-wrap: wrap;
+        gap: 15px 20px;
+      }
+    }
+
     @media (max-width: 640px) {
+      .header-inner {
+        padding: 12px 16px;
+      }
+
+      .brand-block img {
+        width: 52px;
+        height: 52px;
+      }
+
+      .brand-text h1 {
+        font-size: 21px;
+      }
+
+      .brand-text p {
+        font-size: 11px;
+      }
+
+      .main-nav {
+        gap: 12px 16px;
+      }
+
+      .main-nav a {
+        font-size: 13px;
+      }
+
       .about-photo-space {
         min-height: 250px;
       }
@@ -152,29 +329,27 @@
 <body class="bg-white">
 
   <!-- HEADER -->
-  <header id="top" class="bg-white shadow-sm sticky top-0 z-50">
-    <div class="max-w-7xl mx-auto px-5 py-4">
+  <header id="top" class="site-header">
+    <div class="header-inner">
 
-      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+      <a href="#top" class="brand-block">
+        <img src="logo.png" alt="Your Tradie Support logo">
 
-        <a href="#top" class="flex items-center gap-3">
-          <img src="logo.png" alt="Your Tradie Support logo" class="w-16 h-16 object-contain">
-          <div>
-            <h1 class="text-2xl font-bold brand-blue">Your Tradie Support</h1>
-            <p class="text-sm text-gray-600">Admin & Basic Marketing Support for Tradies and Small Businesses</p>
-          </div>
-        </a>
+        <div class="brand-text">
+          <h1>Your Tradie Support</h1>
+          <p>Admin & Basic Marketing Support for Tradies and Small Businesses</p>
+        </div>
+      </a>
 
-        <nav class="flex flex-wrap items-center gap-x-5 gap-y-3 text-sm font-semibold">
-          <a href="#about" class="text-gray-700 hover:text-blue-700">About Us</a>
-          <a href="#admin" class="text-gray-700 hover:text-blue-700">Admin Support</a>
-          <a href="#marketing" class="text-gray-700 hover:text-blue-700">Basic Marketing</a>
-          <a href="#homeowners" class="text-gray-700 hover:text-blue-700">Homeowners: Find a Tradie</a>
-          <a href="#partners" class="text-gray-700 hover:text-blue-700">Our Partners</a>
-          <a href="#contact" class="bg-[#ef7925] text-white px-5 py-3 rounded-lg hover:bg-[#d96516]">Contact Us</a>
-        </nav>
+      <nav class="main-nav">
+        <a href="#about">About Us</a>
+        <a href="#admin">Admin Support</a>
+        <a href="#marketing">Basic Marketing</a>
+        <a href="#homeowners">Homeowners: Find a Tradie</a>
+        <a href="#partners">Our Partners</a>
+        <a href="#contact" class="contact-button">Contact Us</a>
+      </nav>
 
-      </div>
     </div>
   </header>
 
