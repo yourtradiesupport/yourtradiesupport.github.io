@@ -157,6 +157,152 @@ body {
   object-fit:contain;
 }
 
+/* OUR REVIEWS */
+
+.reviews-viewport {
+  overflow:hidden;
+  width:100%;
+}
+
+.reviews-track {
+  display:flex;
+  gap:24px;
+  transition:transform .35s ease;
+  align-items:stretch;
+}
+
+.review-card {
+  flex:0 0 calc((100% - 48px)/3);
+  min-width:0;
+  background:#fff;
+  border:1px solid #e5e7eb;
+  border-radius:16px;
+  padding:26px;
+  box-shadow:0 3px 12px rgba(23,54,83,.05);
+}
+
+.review-person {
+  display:flex;
+  align-items:center;
+  gap:14px;
+  margin-bottom:18px;
+}
+
+.review-avatar {
+  width:62px;
+  height:62px;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-shrink:0;
+  color:#fff;
+  font-size:30px;
+  font-weight:500;
+}
+
+.review-avatar img {
+  width:100%;
+  height:100%;
+  border-radius:50%;
+  object-fit:contain;
+  background:#fff;
+  border:1px solid #e5e7eb;
+}
+
+.review-name {
+  font-size:19px;
+  line-height:1.25;
+  font-weight:700;
+  color:#173653;
+}
+
+.review-date {
+  color:#6b7280;
+  font-size:14px;
+  margin-top:4px;
+}
+
+.review-stars {
+  color:#f2c230;
+  font-size:25px;
+  letter-spacing:3px;
+  margin-bottom:12px;
+}
+
+.review-text {
+  color:#4b5563;
+  line-height:1.7;
+  font-size:15px;
+}
+
+.review-more {
+  color:#ef7925;
+  font-weight:700;
+  text-decoration:underline;
+  cursor:pointer;
+  display:inline-block;
+  margin-top:14px;
+}
+
+.review-controls {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:22px;
+  margin-top:30px;
+}
+
+.review-arrow {
+  width:44px;
+  height:44px;
+  border:0;
+  border-radius:50%;
+  background:#ef7925;
+  color:#fff;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:27px;
+  cursor:pointer;
+  transition:background .2s,transform .2s;
+}
+
+.review-arrow:hover {
+  background:#d96516;
+  transform:scale(1.05);
+}
+
+.review-arrow:disabled {
+  opacity:.35;
+  cursor:not-allowed;
+  transform:none;
+}
+
+.review-position {
+  color:#6b7280;
+  font-size:14px;
+}
+
+@media(max-width:900px) {
+  .review-card {
+    flex-basis:calc((100% - 24px)/2);
+  }
+}
+
+@media(max-width:640px) {
+  .reviews-track { gap:14px; }
+  .review-card {
+    flex-basis:100%;
+    padding:22px;
+  }
+  .review-avatar {
+    width:54px;
+    height:54px;
+    font-size:26px;
+  }
+}
+
 /* TABLET */
 
 @media(max-width:1450px) {
@@ -289,6 +435,7 @@ function gtag_report_conversion(url) {
       <a href="#marketing">Basic Marketing</a>
       <a href="#homeowners">Homeowners: Find a Tradie</a>
       <a href="#partners">Our Partners</a>
+      <a href="#reviews">Our Reviews</a>
       <a href="#contact" class="contact-button">Contact Us</a>
     </nav>
 
@@ -620,6 +767,102 @@ Interested in becoming a Your Tradie Support partner?
 </section>
 
 
+<!-- OUR REVIEWS -->
+
+<section id="reviews" class="section py-16 md:py-20 bg-white">
+<div class="max-w-7xl mx-auto px-5">
+
+  <div class="text-center max-w-3xl mx-auto mb-12">
+    <p class="text-[#ef7925] font-bold uppercase tracking-wide text-sm mb-3">Kind Words</p>
+    <h2 class="text-3xl md:text-4xl font-bold brand-blue mb-5">Our Reviews</h2>
+    <p class="text-gray-700 leading-7">
+      Here's what people are saying about working with Your Tradie Support.
+    </p>
+  </div>
+
+  <div class="reviews-viewport">
+    <div class="reviews-track" id="reviewsTrack">
+
+      <!-- NEWEST REVIEW: OUTSPOKEN TILER -->
+      <article class="review-card">
+        <div class="review-person">
+          <div class="review-avatar">
+            <img src="outspoken-tiler-logo.webp" alt="Outspoken Tiler logo">
+          </div>
+          <div>
+            <h3 class="review-name">Outspoken Tiler</h3>
+            <p class="review-date">Facebook recommendation</p>
+          </div>
+        </div>
+
+        <p class="text-sm font-bold text-[#ef7925] mb-3">RECOMMENDS YOUR TRADIE SUPPORT</p>
+
+        <p class="review-text">
+          Oliver and Natalie Critch from Your Tradie Support have been amazing. For just $95 and 2.5 hours of work, they have massively improved my online presence with many likes, comments and private messages from potential clients and good people.
+        </p>
+
+        <details>
+          <summary class="review-more">Read more</summary>
+          <p class="review-text mt-3">
+            I highly recommend them for your own promotion work or any online marketing and business page development.
+          </p>
+        </details>
+      </article>
+
+      <!-- MIDDLE REVIEW: WILL JAGO -->
+      <article class="review-card">
+        <div class="review-person">
+          <div class="review-avatar" style="background:#285a83;">W</div>
+          <div>
+            <h3 class="review-name">Will Jago</h3>
+            <p class="review-date">Facebook recommendation</p>
+          </div>
+        </div>
+
+        <p class="text-sm font-bold text-[#ef7925] mb-3">RECOMMENDS YOUR TRADIE SUPPORT</p>
+
+        <p class="review-text">
+          I'm on board with Tradie Support in the Eastern Bay of Plenty as a carpenter. For all your business marketing and book keeping Ollie is the man. For all your house maintenance, renovations, roofing etc Tradie Support has all the support you need.
+        </p>
+
+        <details>
+          <summary class="review-more">Read more</summary>
+          <p class="review-text mt-3">
+            Drop Tradie Support a line and he'll get it sorted.
+          </p>
+        </details>
+      </article>
+
+      <!-- OLDEST REVIEW: BILLY HOWAT -->
+      <article class="review-card">
+        <div class="review-person">
+          <div class="review-avatar" style="background:#176b58;">B</div>
+          <div>
+            <h3 class="review-name">Billy Howat</h3>
+            <p class="review-date">November 15</p>
+          </div>
+        </div>
+
+        <p class="text-sm font-bold text-[#ef7925] mb-3">RECOMMENDS YOUR TRADIE SUPPORT</p>
+
+        <p class="review-text">
+          Like to say Ollie is fantastic great guidance and support he has given over the last we while, recommend if you want to make things run smoother and easier.
+        </p>
+      </article>
+
+    </div>
+  </div>
+
+  <div class="review-controls">
+    <button type="button" class="review-arrow" id="reviewsPrev" aria-label="Previous reviews">‹</button>
+    <span class="review-position" id="reviewsPosition">3 reviews</span>
+    <button type="button" class="review-arrow" id="reviewsNext" aria-label="Next reviews">›</button>
+  </div>
+
+</div>
+</section>
+
+
 <!-- CONTACT US -->
 
 <section id="contact" class="section py-16 md:py-20 bg-[#eaf1f8]">
@@ -722,6 +965,54 @@ Find us on Facebook →
 
 <script>
 document.getElementById("year").textContent=new Date().getFullYear();
+
+/* OUR REVIEWS CAROUSEL */
+(function () {
+  const track = document.getElementById("reviewsTrack");
+  const previous = document.getElementById("reviewsPrev");
+  const next = document.getElementById("reviewsNext");
+  const position = document.getElementById("reviewsPosition");
+  if (!track || !previous || !next || !position) return;
+
+  let currentIndex = 0;
+
+  function cardsPerView() {
+    if (window.innerWidth <= 640) return 1;
+    if (window.innerWidth <= 900) return 2;
+    return 3;
+  }
+
+  function updateReviews() {
+    const cards = Array.from(track.children);
+    const visible = cardsPerView();
+    const maxIndex = Math.max(0, cards.length - visible);
+    currentIndex = Math.min(currentIndex, maxIndex);
+
+    if (cards[0]) {
+      const gap = parseFloat(getComputedStyle(track).gap) || 0;
+      const distance = cards[0].getBoundingClientRect().width + gap;
+      track.style.transform = "translateX(-" + (currentIndex * distance) + "px)";
+    }
+
+    previous.disabled = currentIndex === 0;
+    next.disabled = currentIndex >= maxIndex;
+    position.textContent = cards.length + " reviews";
+  }
+
+  previous.addEventListener("click", function () {
+    currentIndex = Math.max(0, currentIndex - 1);
+    updateReviews();
+  });
+
+  next.addEventListener("click", function () {
+    const maxIndex = Math.max(0, track.children.length - cardsPerView());
+    currentIndex = Math.min(maxIndex, currentIndex + 1);
+    updateReviews();
+  });
+
+  window.addEventListener("resize", updateReviews);
+  updateReviews();
+})();
 </script>
 
 </body>
