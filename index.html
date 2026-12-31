@@ -229,15 +229,6 @@ body {
   font-size:15px;
 }
 
-.review-more {
-  color:#ef7925;
-  font-weight:700;
-  text-decoration:underline;
-  cursor:pointer;
-  display:inline-block;
-  margin-top:14px;
-}
-
 .review-controls {
   display:flex;
   align-items:center;
@@ -777,6 +768,7 @@ Here's what people are saying about working with Your Tradie Support.
 <div class="reviews-track" id="reviewsTrack">
 
 <!-- NEWEST REVIEW: OUTSPOKEN TILER -->
+
 <article class="review-card">
 <div class="review-person">
 <div class="review-avatar">
@@ -794,15 +786,14 @@ Here's what people are saying about working with Your Tradie Support.
 Oliver and Natalie Critch from Your Tradie Support have been amazing. For just $95 and 2.5 hours of work, they have massively improved my online presence with many likes, comments and private messages from potential clients and good people.
 </p>
 
-<details>
-<summary class="review-more">Read more</summary>
-<p class="review-text mt-3">
+<p class="review-text mt-4">
 I highly recommend them for your own promotion work or any online marketing and business page development.
 </p>
-</details>
 </article>
 
+
 <!-- MIDDLE REVIEW: WILL JAGO -->
+
 <article class="review-card">
 <div class="review-person">
 <div class="review-avatar" style="background:#285a83;">W</div>
@@ -818,15 +809,14 @@ I highly recommend them for your own promotion work or any online marketing and 
 I'm on board with Tradie Support in the Eastern Bay of Plenty as a carpenter. For all your business marketing and book keeping Ollie is the man. For all your house maintenance, renovations, roofing etc Tradie Support has all the support you need.
 </p>
 
-<details>
-<summary class="review-more">Read more</summary>
-<p class="review-text mt-3">
+<p class="review-text mt-4">
 Drop Tradie Support a line and he'll get it sorted.
 </p>
-</details>
 </article>
 
+
 <!-- OLDEST REVIEW: BILLY HOWAT -->
+
 <article class="review-card">
 <div class="review-person">
 <div class="review-avatar" style="background:#176b58;">B</div>
@@ -956,15 +946,18 @@ Find us on Facebook →
 </div>
 </footer>
 
+
 <script>
 document.getElementById("year").textContent=new Date().getFullYear();
 
 /* OUR REVIEWS CAROUSEL */
+
 (function () {
   const track = document.getElementById("reviewsTrack");
   const previous = document.getElementById("reviewsPrev");
   const next = document.getElementById("reviewsNext");
   const position = document.getElementById("reviewsPosition");
+
   if (!track || !previous || !next || !position) return;
 
   let currentIndex = 0;
@@ -979,6 +972,7 @@ document.getElementById("year").textContent=new Date().getFullYear();
     const cards = Array.from(track.children);
     const visible = cardsPerView();
     const maxIndex = Math.max(0, cards.length - visible);
+
     currentIndex = Math.min(currentIndex, maxIndex);
 
     if (cards[0]) {
